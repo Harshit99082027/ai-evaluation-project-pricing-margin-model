@@ -1,0 +1,17 @@
+{
+  "tasks": 600,
+  "expert_hours": 540.0,
+  "review_hours": 189.0,
+  "total_cost_inr": 1031730,
+  "expert_cost_share_pct": 49.7,
+  "quote_for_35pct_margin_inr": 1587277,
+  "price_per_task_inr": 2645,
+  "cost_per_task_inr": 1720,
+  "margin_if_rate_up_10pct": 31.6,
+  "margin_if_hours_up_15pct": 27.3,
+  "margin_if_both": 23.4,
+  "margin_if_review_ratio_050": 27.5,
+  "breakeven_expert_rate_for_20pct_floor_inr": 1370,
+  "quote_buffer_recommended_pct": 8,
+  "buffered_quote_inr": 1714259
+}

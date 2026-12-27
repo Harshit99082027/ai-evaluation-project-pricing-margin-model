@@ -1,0 +1,7 @@
+scenario,total_cost_inr,margin_at_quote_pct,quote_needed_for_35pct_inr
+base,1031730,35.0,1587277
+expert rate +10%,1085595,31.6,1670146
+hours per task +15%,1154202,27.3,1775695
+rate +10% and hours +15%,1216147,23.4,1870995
+review ratio 0.35 to 0.50,1150800,27.5,1770462
+rate -5% via panel mix,1004798,36.7,1545842
